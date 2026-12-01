@@ -34,7 +34,7 @@ System MUST alert the supervisor when half a window passes unassigned, and the o
 
 ## Gaps
 
-- **Scenario with no automated evidence:**
-- **Why it matters:**
-- **Unconfirmed capability:**
-- **Who could confirm it:**
+- **Scenario with no automated evidence:** 003-FR-001-review
+- **Why it matters:** missing tracking ids make it hard to trace
+- **Unconfirmed capability:** can trace tracking ids
+- **Who could confirm it:** engineering lead
