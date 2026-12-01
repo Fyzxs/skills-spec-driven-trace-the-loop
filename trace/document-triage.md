@@ -18,13 +18,19 @@ to check your work.
 
 | Link | What you found |
 | --- | --- |
-| Intent | |
-| Requirement | |
-| Scenario | |
-| Feature | |
-| Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Intent | Time prior-authorization requests and appeals; flag expedited ones; alert at half the window. |
+| Requirement | Requirement: 003-FR-016
+System MUST alert the supervisor when half a window passes unassigned, and the on-call queue when expedited documents arrive outside business hours. |
+| Scenario |Scenario: 003-US4-AS3
+- GIVEN an expedited appeal received at 11:40 p.m. on a Saturday
+- WHEN it is classified
+- THEN its clock starts at 11:40 p.m. and the on-call queue is notified. |
+| Feature | features/document-triage.feature Time prior-authorization requests and appeals; flag expedited ones; alert at half the window.|
+| Code | src/document-triage.js, export function triageDocument|
+| Evidence | 1 scenario (1 passed)
+3 steps (3 passed)
+0m 0.011s (0m 0.002s executing your code)|
+| Not proven by the evidence | that the halfway point alerts supervisor|
 
 ## Gaps
 
