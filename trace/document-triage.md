@@ -30,7 +30,7 @@ System MUST alert the supervisor when half a window passes unassigned, and the o
 | Evidence | 1 scenario (1 passed)
 3 steps (3 passed)
 0m 0.011s (0m 0.002s executing your code)|
-| Not proven by the evidence | that the halfway point alerts supervisor|
+| Not proven by the evidence | and the on-call queue is notified |
 
 ## Gaps
 
